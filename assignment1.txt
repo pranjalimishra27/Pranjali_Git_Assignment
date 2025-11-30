@@ -2,3 +2,4 @@ This is my git assignment.
 This is my second modification.
 This line is added in chapter-two branch.
 Another change only in chapter-two.
+This is stash change 3.
